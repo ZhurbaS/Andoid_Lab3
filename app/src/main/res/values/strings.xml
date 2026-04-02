@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lab2_Variant4</string>
+    <string name="_1">Оберіть мову (Фрагмент 1):</string>
+    <string name="dd">ОК (Показати результат)</string>
+    <string name="_2">Результат (Фрагмент 2):</string>
+    <string name="cancel">Cancel (Очистити)</string>
+    <string name="vv">Переглянути історію</string>
+    <string name="historysaved">Історія збережених даних:</string>
+    <string name="loading">Завантаження...</string>
+    <string name="back">Назад</string>
+    <string name="clearhistory">Очистити історію</string>
+</resources>
